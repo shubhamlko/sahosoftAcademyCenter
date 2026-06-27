@@ -1,0 +1,6 @@
+[
+  {"id":1,"name":"Amit Sahoo","role":"Founder & Lead Instructor","bio":"10+ years building software products. Former engineer at Google India. Passionate about making tech education accessible.","avatar":"https://i.pravatar.cc/150?img=7","linkedin":"#","twitter":"#","courses":5,"students":25000},
+  {"id":2,"name":"Priya Singh","role":"JavaScript & React Instructor","bio":"Full-stack developer with expertise in modern JavaScript ecosystems. Love teaching and breaking down complex concepts.","avatar":"https://i.pravatar.cc/150?img=5","linkedin":"#","twitter":"#","courses":3,"students":31000},
+  {"id":3,"name":"Karan Mehta","role":"Cloud & DevOps Instructor","bio":"AWS Certified Solutions Architect. Helped 50+ companies migrate to cloud. Kubernetes enthusiast.","avatar":"https://i.pravatar.cc/150?img=3","linkedin":"#","twitter":"#","courses":4,"students":12000},
+  {"id":4,"name":"Sneha Patel","role":"Data Science & AI Instructor","bio":"Data Scientist & Kaggle competitor. MSc in Computer Science from IIT Bombay. Making AI approachable for everyone.","avatar":"https://i.pravatar.cc/150?img=9","linkedin":"#","twitter":"#","courses":3,"students":16000}
+]
